@@ -1,0 +1,13 @@
+{
+  "name": "anon-chat",
+  "version": "1.0.0",
+  "description": "Anonymous 1-to-1 chat web app - both users stay anonymous, matched randomly",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

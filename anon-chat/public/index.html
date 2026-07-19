@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UNKNOWN // Anonymous Transmission</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ LANDING / COVER SCREEN ============ -->
+  <section id="cover-screen" class="screen active">
+    <div class="folder">
+      <div class="folder-tab">FILE NO. <span id="file-number">------</span></div>
+
+      <div class="stamp">CLASSIFIED</div>
+
+      <h1 class="title">TALK TO A<br/>STRANGER.<br/><span class="redact-line" aria-hidden="true"></span></h1>
+      <p class="subtitle">No names. No profiles. No history.<br/>Just you, a stranger, and a live line of text.</p>
+
+      <button id="begin-btn" class="stamp-btn">
+        <span>BEGIN TRANSMISSION</span>
+      </button>
+
+      <div class="meta-row">
+        <div class="meta-item">
+          <span class="meta-label">ONLINE NOW</span>
+          <span class="meta-value" id="stat-online">--</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">CHATS STARTED</span>
+          <span class="meta-value" id="stat-chats">--</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHAT / TERMINAL SCREEN ============ -->
+  <section id="chat-screen" class="screen">
+    <header class="terminal-header">
+      <div class="agent-id">
+        <span class="agent-label">YOU ARE</span>
+        <span class="agent-tag" id="my-tag">--------</span>
+      </div>
+      <div class="connection-status" id="connection-status">
+        <span class="status-dot"></span>
+        <span id="status-text">establishing link…</span>
+      </div>
+      <button id="leave-btn" class="ghost-btn" title="End this transmission">END</button>
+    </header>
+
+    <div id="message-log" class="message-log">
+      <div class="log-line system-line">— secure anonymous line opened —</div>
+    </div>
+
+    <div class="typing-indicator" id="typing-indicator">stranger is typing<span class="dots"><span>.</span><span>.</span><span>.</span></span></div>
+
+    <form id="message-form" class="message-form">
+      <span class="prompt-char">&gt;</span>
+      <input type="text" id="message-input" placeholder="type your message…" autocomplete="off" maxlength="1000" disabled />
+      <button type="submit" class="send-btn" id="send-btn" disabled>SEND</button>
+    </form>
+  </section>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
