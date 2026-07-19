@@ -1,4 +1,4 @@
-# Anonymous Chat — Minor Project
+# Anonymous Chat
 
 A simple full-stack web app where two strangers get randomly paired and can
 chat in real time — neither person ever sees a name, email, or profile.
@@ -22,7 +22,7 @@ data across restarts.
 
 ---
 
-## How It Works (for your viva / report)
+## How It Works
 
 1. **Connection**: When a browser opens the site, the server (via Socket.io)
    generates a random anonymous tag for that visitor (e.g. `QuietOwl-a13c`)
